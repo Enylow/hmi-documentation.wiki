@@ -1,0 +1,17 @@
+# `TagReg` — source placeholder (no functions)
+
+[← Documentation home](Home) · [API index](Reference-Api-Index)
+
+The supplied `com.holdmylua.source.bindings.TagReg` class has an empty body and does not expose `createBinding()` or any callable functions. Therefore, there is **no registered Lua binding from this class** in the active runtime.
+
+Do not confuse this placeholder with other classes:
+- For diagnostic widgets use [`debug`](Lua-Debug) (`DebugBinding`, not `Debug`).
+- For item tags use [`item.isIn`](Lua-Item) and [`items.getAllByTag`](Lua-Items) (not `TagReg`).
+- `KeyBindManager` belongs to the **legacy model-script compatibility environment**; it is not exported by `Keybind`.
+- No `overlay` API is registered from `Overlay`.
+
+This page exists so every class in the binding package is accounted for and its lack of API is unambiguous.
+
+
+---
+**Source:** `src/main/java/com/holdmylua/source/bindings/TagReg.java` in the supplied HMI source archive.
